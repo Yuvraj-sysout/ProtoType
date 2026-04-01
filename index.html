@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="XYZ Cafe — Where every cup tells a story. Premium artisan coffee, handcrafted pastries, and a warm ambiance in the heart of the city.">
+  <meta name="keywords" content="XYZ Cafe, artisan coffee, cafe, pastries, specialty coffee, brunch">
+  <title>XYZ Cafe — Artisan Coffee & Fine Dining</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div class="loader-overlay" id="loader">
+    <div class="loader-logo">XYZ</div>
+    <div class="loader-bar">
+      <div class="loader-bar-inner"></div>
+    </div>
+  </div>
+
+  <!-- ===== CURSOR GLOW ===== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===== FLOATING PARTICLES ===== -->
+  <div class="particles-container" id="particles"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo">XYZ</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" onclick="closeMenu()">Home</a></li>
+      <li><a href="#about" onclick="closeMenu()">About</a></li>
+      <li><a href="#menu" onclick="closeMenu()">Menu</a></li>
+      <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+      <li><a href="#testimonials" onclick="closeMenu()">Reviews</a></li>
+      <li><a href="#reservation" class="nav-reserve-btn" onclick="closeMenu()">Reserve</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="XYZ Cafe ambiance">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">Est. 2018 · Artisan Coffee House</p>
+      <h1 class="hero-title">XYZ</h1>
+      <p class="hero-subtitle">Where every cup tells a story</p>
+      <div class="hero-divider"></div>
+      <div class="hero-cta">
+        <a href="#menu"><button class="btn-primary">Explore Menu</button></a>
+        <a href="#reservation"><button class="btn-secondary">Book a Table</button></a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about" id="about">
+    <div class="about-container">
+      <div class="about-image-wrapper reveal-left">
+        <div class="about-image">
+          <img src="images/interior.png" alt="Inside XYZ Cafe">
+        </div>
+        <div class="about-image-accent"></div>
+        <div class="about-experience">
+          <div class="number" id="yearsCounter">8</div>
+          <div class="label">Years of<br>Excellence</div>
+        </div>
+      </div>
+      <div class="about-content reveal-right">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title">Crafted with Passion,<br>Served with Love</h2>
+        <p class="about-text">
+          Born from a deep love of exceptional coffee and the art of hospitality, XYZ Cafe has been a sanctuary for coffee enthusiasts since 2018. We source our beans from the finest single-origin farms across Ethiopia, Colombia, and Guatemala, roasting them in-house to perfection.
+        </p>
+        <p class="about-text" style="margin-top: 15px;">
+          Every dish on our menu is crafted with locally sourced, seasonal ingredients — because we believe great food begins with great ingredients.
+        </p>
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="about-feature-icon">☕</div>
+            <span class="about-feature-text">Single-Origin Beans</span>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">🍳</div>
+            <span class="about-feature-text">Farm-to-Table</span>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">🌿</div>
+            <span class="about-feature-text">Organic Ingredients</span>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">🎶</div>
+            <span class="about-feature-text">Live Jazz Nights</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <section class="stats-bar">
+    <div class="stats-container">
+      <div class="stat-item reveal">
+        <div class="stat-number" data-target="50">0</div>
+        <p class="stat-label">Menu Items</p>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-number" data-target="12000">0</div>
+        <p class="stat-label">Happy Customers</p>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-number" data-target="15">0</div>
+        <p class="stat-label">Awards Won</p>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-number" data-target="8">0</div>
+        <p class="stat-label">Years Experience</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU SECTION ===== -->
+  <section class="menu" id="menu">
+    <div class="menu-container">
+      <div class="section-header reveal">
+        <p class="section-label">Our Menu</p>
+        <h2 class="section-title">Curated with Care</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="menu-tabs reveal">
+        <button class="menu-tab active" onclick="switchMenuTab('coffee')">Coffee</button>
+        <button class="menu-tab" onclick="switchMenuTab('brunch')">Brunch</button>
+        <button class="menu-tab" onclick="switchMenuTab('desserts')">Desserts</button>
+        <button class="menu-tab" onclick="switchMenuTab('drinks')">Drinks</button>
+      </div>
+
+      <!-- Coffee Menu -->
+      <div class="menu-grid reveal" id="menu-coffee">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Ethiopian Pour Over</h3>
+            <p class="menu-item-desc">Single-origin Yirgacheffe with notes of blueberry & dark chocolate</p>
+            <div class="menu-item-tags"><span class="menu-tag popular">Popular</span></div>
+          </div>
+          <span class="menu-item-price">$6.50</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">XYZ Signature Latte</h3>
+            <p class="menu-item-desc">House-roasted espresso, oat milk, vanilla bean & caramel drizzle</p>
+            <div class="menu-item-tags"><span class="menu-tag popular">Bestseller</span></div>
+          </div>
+          <span class="menu-item-price">$7.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Colombian Cold Brew</h3>
+            <p class="menu-item-desc">24-hour steeped Huila beans, served over ice with a citrus twist</p>
+          </div>
+          <span class="menu-item-price">$5.50</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Matcha Ceremony Latte</h3>
+            <p class="menu-item-desc">Ceremonial-grade Uji matcha, steamed oat milk, honey</p>
+            <div class="menu-item-tags"><span class="menu-tag vegan">Vegan</span></div>
+          </div>
+          <span class="menu-item-price">$6.50</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Double Espresso</h3>
+            <p class="menu-item-desc">Rich, bold extraction from our house blend</p>
+          </div>
+          <span class="menu-item-price">$4.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Lavender Cappuccino</h3>
+            <p class="menu-item-desc">Espresso, steamed milk, house-made lavender syrup</p>
+            <div class="menu-item-tags"><span class="menu-tag new">New</span></div>
+          </div>
+          <span class="menu-item-price">$6.00</span>
+        </div>
+      </div>
+
+      <!-- Brunch Menu -->
+      <div class="menu-grid menu-category-hidden" id="menu-brunch">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Avocado Toast Royale</h3>
+            <p class="menu-item-desc">Sourdough, smashed avocado, poached eggs, chili flakes, microgreens</p>
+            <div class="menu-item-tags"><span class="menu-tag popular">Bestseller</span></div>
+          </div>
+          <span class="menu-item-price">$14.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Eggs Benedict XYZ</h3>
+            <p class="menu-item-desc">Brioche, smoked salmon, poached eggs, hollandaise, capers</p>
+          </div>
+          <span class="menu-item-price">$16.50</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Truffle Mushroom Omelette</h3>
+            <p class="menu-item-desc">Free-range eggs, wild mushrooms, gruyère, truffle oil, fresh herbs</p>
+            <div class="menu-item-tags"><span class="menu-tag new">New</span></div>
+          </div>
+          <span class="menu-item-price">$15.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Açaí Power Bowl</h3>
+            <p class="menu-item-desc">Açaí blend, granola, banana, berries, coconut flakes, honey</p>
+            <div class="menu-item-tags"><span class="menu-tag vegan">Vegan</span></div>
+          </div>
+          <span class="menu-item-price">$13.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Buttermilk Pancake Stack</h3>
+            <p class="menu-item-desc">Fluffy pancakes, maple syrup, seasonal berries, whipped cream</p>
+          </div>
+          <span class="menu-item-price">$12.50</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Shakshuka Skillet</h3>
+            <p class="menu-item-desc">Spiced tomato sauce, poached eggs, feta, served with sourdough</p>
+            <div class="menu-item-tags"><span class="menu-tag popular">Popular</span></div>
+          </div>
+          <span class="menu-item-price">$14.50</span>
+        </div>
+      </div>
+
+      <!-- Desserts Menu -->
+      <div class="menu-grid menu-category-hidden" id="menu-desserts">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Chocolate Lava Cake</h3>
+            <p class="menu-item-desc">Warm molten chocolate center, vanilla bean ice cream, gold leaf</p>
+            <div class="menu-item-tags"><span class="menu-tag popular">Signature</span></div>
+          </div>
+          <span class="menu-item-price">$11.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Crème Brûlée</h3>
+            <p class="menu-item-desc">Classic French custard, caramelized sugar crust, fresh berries</p>
+          </div>
+          <span class="menu-item-price">$9.50</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Tiramisu</h3>
+            <p class="menu-item-desc">Espresso-soaked ladyfingers, mascarpone cream, cocoa dusting</p>
+            <div class="menu-item-tags"><span class="menu-tag popular">Bestseller</span></div>
+          </div>
+          <span class="menu-item-price">$10.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Pistachio Croissant</h3>
+            <p class="menu-item-desc">Buttery layers, pistachio cream filling, crushed pistachios</p>
+            <div class="menu-item-tags"><span class="menu-tag new">New</span></div>
+          </div>
+          <span class="menu-item-price">$7.50</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">New York Cheesecake</h3>
+            <p class="menu-item-desc">Creamy cheesecake, graham crust, raspberry coulis</p>
+          </div>
+          <span class="menu-item-price">$9.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Affogato al Caffè</h3>
+            <p class="menu-item-desc">Vanilla gelato drowned in a shot of hot espresso</p>
+          </div>
+          <span class="menu-item-price">$8.00</span>
+        </div>
+      </div>
+
+      <!-- Drinks Menu -->
+      <div class="menu-grid menu-category-hidden" id="menu-drinks">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Mango Sunset Smoothie</h3>
+            <p class="menu-item-desc">Mango, passion fruit, coconut milk, turmeric</p>
+            <div class="menu-item-tags"><span class="menu-tag vegan">Vegan</span></div>
+          </div>
+          <span class="menu-item-price">$8.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">XYZ Signature Mocktail</h3>
+            <p class="menu-item-desc">Muddled berries, elderflower, sparkling water, mint</p>
+            <div class="menu-item-tags"><span class="menu-tag popular">Bestseller</span></div>
+          </div>
+          <span class="menu-item-price">$9.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Fresh Orange Juice</h3>
+            <p class="menu-item-desc">Freshly squeezed Valencia oranges</p>
+          </div>
+          <span class="menu-item-price">$5.50</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Chai Spice Latte</h3>
+            <p class="menu-item-desc">House-blended chai spices, steamed milk, cinnamon</p>
+          </div>
+          <span class="menu-item-price">$6.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Hot Chocolate Deluxe</h3>
+            <p class="menu-item-desc">Belgian chocolate, whipped cream, cocoa nibs, marshmallow</p>
+            <div class="menu-item-tags"><span class="menu-tag popular">Popular</span></div>
+          </div>
+          <span class="menu-item-price">$6.50</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3 class="menu-item-name">Iced Berry Lemonade</h3>
+            <p class="menu-item-desc">Fresh lemon, mixed berries, agave, sparkling water</p>
+            <div class="menu-item-tags"><span class="menu-tag new">New</span></div>
+          </div>
+          <span class="menu-item-price">$7.00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPECIALTIES ===== -->
+  <section class="specialties" id="specialties">
+    <div class="specialties-container">
+      <div class="section-header reveal">
+        <p class="section-label">Chef's Selection</p>
+        <h2 class="section-title">Today's Specials</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="specialties-grid">
+        <div class="specialty-card reveal-scale">
+          <img src="images/latte.png" alt="Signature Latte">
+          <div class="specialty-overlay">
+            <h3 class="specialty-name">Signature Latte</h3>
+            <p class="specialty-desc">Our award-winning latte with house-roasted beans, artful foam, and a hint of vanilla.</p>
+            <span class="specialty-price">$7.00</span>
+          </div>
+        </div>
+        <div class="specialty-card reveal-scale">
+          <img src="images/food-spread.png" alt="Brunch Platter">
+          <div class="specialty-overlay">
+            <h3 class="specialty-name">Weekend Brunch</h3>
+            <p class="specialty-desc">A curated spread of our finest breakfast offerings for the perfect weekend morning.</p>
+            <span class="specialty-price">$22.00</span>
+          </div>
+        </div>
+        <div class="specialty-card reveal-scale">
+          <img src="images/dessert.png" alt="Chocolate Lava Cake">
+          <div class="specialty-overlay">
+            <h3 class="specialty-name">Lava Cake</h3>
+            <p class="specialty-desc">Rich molten chocolate center with gold leaf garnish and fresh berries.</p>
+            <span class="specialty-price">$11.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-container">
+      <div class="section-header reveal">
+        <p class="section-label">Visual Experience</p>
+        <h2 class="section-title">Captured Moments</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal-scale" onclick="openLightbox(this)">
+          <img src="images/interior.png" alt="Cafe Interior">
+          <div class="gallery-item-overlay">
+            <div class="gallery-icon">+</div>
+          </div>
+        </div>
+        <div class="gallery-item reveal-scale" onclick="openLightbox(this)">
+          <img src="images/latte.png" alt="Latte Art">
+          <div class="gallery-item-overlay">
+            <div class="gallery-icon">+</div>
+          </div>
+        </div>
+        <div class="gallery-item reveal-scale" onclick="openLightbox(this)">
+          <img src="images/food-spread.png" alt="Food Spread">
+          <div class="gallery-item-overlay">
+            <div class="gallery-icon">+</div>
+          </div>
+        </div>
+        <div class="gallery-item reveal-scale" onclick="openLightbox(this)">
+          <img src="images/dessert.png" alt="Dessert">
+          <div class="gallery-item-overlay">
+            <div class="gallery-icon">+</div>
+          </div>
+        </div>
+        <div class="gallery-item reveal-scale" onclick="openLightbox(this)">
+          <img src="images/exterior.png" alt="Cafe Exterior">
+          <div class="gallery-item-overlay">
+            <div class="gallery-icon">+</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials-container">
+      <div class="section-header reveal">
+        <p class="section-label">What People Say</p>
+        <h2 class="section-title">Stories from Our Guests</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="testimonials-slider reveal">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card">
+            <p class="testimonial-quote">The atmosphere at XYZ is unmatched. Every visit feels like a warm embrace — the coffee is exquisite, the pastries divine, and the staff treats you like family.</p>
+            <div class="testimonial-author">
+              <p class="testimonial-name">Sophia Laurent</p>
+              <p class="testimonial-role">Food Blogger</p>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <p class="testimonial-quote">I've traveled the world tasting coffee, and XYZ's Ethiopian Pour Over is genuinely one of the finest cups I've ever had. This place is a hidden gem.</p>
+            <div class="testimonial-author">
+              <p class="testimonial-name">James Chen</p>
+              <p class="testimonial-role">Coffee Enthusiast</p>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <p class="testimonial-quote">Our weekend brunch ritual always brings us back to XYZ. The Avocado Toast Royale paired with their Signature Latte is pure perfection.</p>
+            <div class="testimonial-author">
+              <p class="testimonial-name">Emily Rodriguez</p>
+              <p class="testimonial-role">Regular Guest</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-dots" id="testimonialDots">
+          <div class="testimonial-dot active" onclick="goToTestimonial(0)"></div>
+          <div class="testimonial-dot" onclick="goToTestimonial(1)"></div>
+          <div class="testimonial-dot" onclick="goToTestimonial(2)"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVATION / CTA ===== -->
+  <section class="reservation" id="reservation">
+    <div class="reservation-bg">
+      <img src="images/exterior.png" alt="XYZ Cafe Exterior">
+    </div>
+    <div class="reservation-container reveal">
+      <p class="section-label">Visit Us</p>
+      <h2 class="section-title">Reserve Your Experience</h2>
+      <p class="reservation-text">
+        Whether it's a quiet morning coffee, a weekend brunch with friends, or an evening of live jazz — your table awaits at XYZ.
+      </p>
+      <div class="reservation-hours">
+        <div class="hours-item">
+          <p class="hours-day">Mon – Fri</p>
+          <p class="hours-time">7:00 AM – 10:00 PM</p>
+        </div>
+        <div class="hours-item">
+          <p class="hours-day">Saturday</p>
+          <p class="hours-time">8:00 AM – 11:00 PM</p>
+        </div>
+        <div class="hours-item">
+          <p class="hours-day">Sunday</p>
+          <p class="hours-time">8:00 AM – 9:00 PM</p>
+        </div>
+      </div>
+      <div class="reservation-cta">
+        <button class="btn-primary" onclick="alert('Reservation system coming soon! Call us at (555) 123-4567')">
+          Book a Table
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="contact">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">XYZ</a>
+        <p>A sanctuary for coffee lovers and food enthusiasts. Where every cup tells a story and every bite is a celebration.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Yelp">⭐</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#menu">Full Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reservation">Reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-heading">Menu</h4>
+        <ul class="footer-links">
+          <li><a href="#menu" onclick="switchMenuTab('coffee')">Coffee & Espresso</a></li>
+          <li><a href="#menu" onclick="switchMenuTab('brunch')">Brunch</a></li>
+          <li><a href="#menu" onclick="switchMenuTab('desserts')">Desserts & Pastries</a></li>
+          <li><a href="#menu" onclick="switchMenuTab('drinks')">Cold Drinks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-heading">Contact</h4>
+        <div class="footer-contact-item">
+          <span class="footer-contact-icon">📍</span>
+          <span>123 Coffee Lane, Downtown District, New York, NY 10001</span>
+        </div>
+        <div class="footer-contact-item">
+          <span class="footer-contact-icon">📞</span>
+          <span>(555) 123-4567</span>
+        </div>
+        <div class="footer-contact-item">
+          <span class="footer-contact-icon">✉️</span>
+          <span>hello@xyzcafe.com</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 XYZ Cafe. All rights reserved.</p>
+      <p>Crafted with ☕ & ❤️</p>
+    </div>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+    <img src="" alt="Gallery preview" id="lightboxImg">
+  </div>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script src="script.js"></script>
+</body>
+</html>
